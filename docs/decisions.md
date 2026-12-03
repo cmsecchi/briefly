@@ -29,3 +29,6 @@ One line per decision: date, the decision, and why. Newest last.
 - 2026-12-03  Evals are part of the product: precision@10 of the ranking against keyword and
   chronological baselines, a labelled-pairs set for deduplication, and (milestone 2) a summary
   judge calibrated against human grades. Eval sets use the public demo profile only.
+- 2026-12-03  The page is bilingual (English and Spanish) with a toggle, defaulting to the
+  browser language. Why: the repo and demo are public and international; the owner reads in
+  Spanish.

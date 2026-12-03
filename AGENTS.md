@@ -33,8 +33,8 @@ Read the relevant document before working; do not duplicate its content elsewher
 
 ## Key conventions
 
-- English for all code, identifiers, comments, commits and documentation. Page text is in
-  Spanish (es-ES) for now.
+- English for all code, identifiers, comments, commits and documentation. Page text exists in
+  English and Spanish, with a language toggle; the default follows the browser language.
 - No hardcoded values: profiles, topics, thresholds and model names come from configuration.
 - Deterministic first: a model is called only where judgment is needed (see
   docs/decisions.md). Collecting, deduplicating, ranking and publishing are plain code.
