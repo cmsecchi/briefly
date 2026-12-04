@@ -54,6 +54,8 @@ what it does, but why it exists and why it is written that way.
 - Comment the start of every non-trivial function, any business rule or non-obvious logic, and
   configuration values with a specific reason.
 - Do not comment the self-evident or standard boilerplate.
+- Keep comments short: a file header up to 15 lines, each comment inside the code up to 5 lines.
+  No file should carry more comment than code.
 
 ## Privacy and safety invariants
 
