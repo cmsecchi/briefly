@@ -18,7 +18,8 @@ before, a daily podcast, and questions over your own news archive.
 - Optional private mode: your page and archive are encrypted with your passphrase.
 - Every ranking and summary change is measured against a labelled evaluation set.
 
-Design decisions and their reasons: [`docs/decisions.md`](docs/decisions.md). Visual reference:
+Design decisions and their reasons: [`docs/decisions.md`](docs/decisions.md), with the large
+ones in [`docs/adr/`](docs/adr/). Visual reference:
 [`docs/design/demo.html`](docs/design/demo.html) (fictional news).
 
 ## Roadmap
