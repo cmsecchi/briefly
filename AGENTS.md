@@ -25,7 +25,7 @@ measured evals, (3) anyone who wants to run their own copy.
 ## Documentation map
 
 Read the relevant document before working; do not duplicate its content elsewhere.
-- **docs/decisions.md**: every decision that still binds, one line each. Read before changing
+- **docs/decisions.md**: every decision that still binds, one row each. Read before changing
   how news is collected, ranked, stored, summarised or published.
 - **docs/adr/**: the full record (context, consequences, alternatives) of the large decisions;
   open the one a decisions line points to when a ticket touches it.
