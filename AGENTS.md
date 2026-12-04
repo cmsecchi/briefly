@@ -47,9 +47,8 @@ Read the relevant document before working; do not duplicate its content elsewher
 
 ## Code documentation
 
-The owner is not a professional software developer. Code must be documented clearly enough for
-someone learning to understand not just what it does, but why it exists and why it is written
-that way.
+Code must be documented clearly enough for a reader new to the codebase to understand not just
+what it does, but why it exists and why it is written that way.
 
 - Every file starts with a header comment: what it is, its role, and why it exists.
 - Comment the start of every non-trivial function, any business rule or non-obvious logic, and

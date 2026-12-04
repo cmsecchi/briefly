@@ -12,4 +12,4 @@ consequences, alternatives); its line points to it.
 2026-12-03  Archive: one Parquet file per day on a `data` branch; retrieval in memory, no vector database. See ADR-0003.
 2026-12-03  Private mode per profile: page, archive and embeddings encrypted with AES-GCM, decrypted in the browser; the demo profile stays public. See ADR-0004.
 2026-12-03  Evals are part of the product: precision@10 against keyword and chronological baselines, labelled duplicate pairs, and (milestone 2) a summary judge calibrated against human grades. Eval sets use the public demo profile only.
-2026-12-03  The page is bilingual (English and Spanish) with a toggle, defaulting to the browser language. The repo and demo are public and international; the owner reads in Spanish.
+2026-12-03  The page is bilingual (English and Spanish) with a toggle, defaulting to the browser language. The repo and demo are public and international, and many readers prefer Spanish.
