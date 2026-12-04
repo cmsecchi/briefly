@@ -1,0 +1,27 @@
+# CI for briefly: tests and lint on every pull request.
+# Written for this repo (it depends on the stack); the punchlist workflows only call make.
+# Make the `checks` job a required check in the main ruleset, next to `secrets / gitleaks`.
+# The repo is public, so Actions minutes are free; still no run on push to main, because the PR
+# run already tests the PR merged into main.
+name: ci
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: make setup
+      - run: make test
+      - run: make lint
