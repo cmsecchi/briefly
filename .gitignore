@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Pipeline output built locally (CI and the daily run build their own)
+site/
+cache/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
